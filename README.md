@@ -16,7 +16,7 @@
 
 I studied Mechanical Engineering at IIT Patna and co-founded Osteo, a startup building an exoskeleton for osteoarthritis patients. Since 2023 I have been a Software Engineer at Finoli Technologies, working across backend, frontend, AI and DevOps.
 
-Alongside my job, I'm building Biosy AI with my co-founder [Sujit Yadav](https://github.com/Jitsu-13): an AI-powered health app.
+Alongside my job, I'm building [Biosy AI](https://www.biosy.in/) with my co-founder [Sujit Yadav](https://github.com/Jitsu-13): an AI-powered health app.
 
 ---
 
