@@ -49,6 +49,6 @@ Alongside my job, I'm building **[Biosy AI](https://www.biosy.in/)** with my co-
 
 ## Get in touch
 
-Happy to compare notes on **AI**, **healthcare** or **backend systems**.
+Happy to compare notes on **AI**, **Fintech**,  **Healthcare** or **Backend systems**.
 
 [Email](mailto:vivekrajrollno21@gmail.com) · [LinkedIn](https://www.linkedin.com/in/vivek-raj-443aa814a/) · [Portfolio](https://vivekraj21.github.io/)
