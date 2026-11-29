@@ -1,38 +1,50 @@
+<div align="center">
 
-<h1 align="center">Hi 👋, I'm Vivek Raj</h1>
+# Vivek Raj
 
-### 💼 About Me  
-🔹 Experienced **Software Engineer** with **2+ years** of professional experience.  
-🔹 Specializing in **Java, Javascript, Spring Boot,Vert.x,Vue.js RESTful APIs, PostgreSQL, MySQL, Google Cloud, AWS Cloud, Jenkins and CI/CD pipelines**.  
-🔹 Strong understanding of **Database design, System architecture, and Microservices**.  
-🔹 Hands-on experience with **Docker, Kubernetes, and cloud infrastructure management**.  
+### **Engineer. Learner. Builder.**
 
-### 🔧 Tech Stack  
-✔ **Backend:** Java, Spring Boot, Vert.x, Hibernate, REST APIs, Microservices  
-✔ **Frontend:** Javascript, Vue.js, HTML, CSS, PrimeFlex
-✔ **Database:** PostgreSQL, MySQL, Flyway (DB versioning), Redis  
-✔ **Cloud & DevOps:** GCP, AWS, Jenkins, Docker, Helm Chart, CI/CD 
-✔ **Other Tools:** Git, Maven, JUnit, Mockito, RabbitMQ, Kafka
+**The real measure of technology is the lives it changes.**
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=vivekraj21&label=Profile%20views&color=0e75b6&style=flat" alt="vivekraj21" /> </p>
+[Portfolio](https://vivekraj21.github.io/) · [LinkedIn](https://www.linkedin.com/in/vivek-raj-443aa814a/) · [Resume](https://drive.google.com/file/d/10HVKboedWhKORg7-Px9NZSirK4FxE7sR/view?usp=drive_link) · [Email](mailto:vivekrajrollno21@gmail.com)
 
-- 👨‍💻 Portfolio [https://vivekraj21.github.io/](https://vivekraj21.github.io/)
+</div>
 
-- 👨‍💻 Resume [Vivek_Raj_Resume](https://drive.google.com/file/d/10HVKboedWhKORg7-Px9NZSirK4FxE7sR/view?usp=drive_link)
+---
 
-- 📫 Gmail **vivekraj1016@gmail.com**
+## About me
 
-- 👨‍💻 LinkedIn [https://www.linkedin.com/in/vivek-raj-443aa814a/](https://www.linkedin.com/in/vivek-raj-443aa814a/)
+I studied Mechanical Engineering at IIT Patna and co-founded Osteo, a startup building an exoskeleton for osteoarthritis patients. Since 2023 I have been a Software Engineer at Finoli Technologies, working across backend, frontend, AI and DevOps.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white" alt="java" width="80" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="javascript" width="100" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="css3" width="80" height="40"/> </a>  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="html5" width="80" height="40"/> </a>  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="mysql" width="80" height="40"/> </a> <a href="https://aws.amazon.com/" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" width="80" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white" alt="spring" width="80" height="40"/> </a>
- <a> <img src="https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white" alt="swagger" width="80" height="40"/> </a>
-  <a> <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" width="100" height="40"/> </a> 
- <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a>
- </p>
+Alongside my job, I'm building Biosy AI with my co-founder [Sujit Yadav](https://github.com/Jitsu-13): an AI-powered health app.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=vivekraj21&show_icons=true&locale=en&layout=compact" alt="vivekraj21" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=vivekraj21&show_icons=true&locale=en" alt="vivekraj21" /></p>
+## Tech stack
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=vivekraj21&" alt="vivekraj21" /></p> 
+**Languages:** Java, Python, JavaScript
+**Backend:** Spring Boot, Vert.x, FastAPI
+**AI:** LangGraph, LangChain, RAG, LangSmith, Ollama
+**Voice AI:** LiveKit Agents, Whisper, Vosk, Piper TTS, VAD
+**Databases:** PostgreSQL, MySQL, pgvector, Redis
+**Messaging:** RabbitMQ, Kafka
+**DevOps:** Docker, Kubernetes, Helm, Jenkins, GCP
+**Frontend:** Vue.js, HTML, CSS, PrimeFlex
+**Security:** OAuth, Access Tokens, Basic Auth
+**Architecture:** Event-driven, Microservices, REST
+**Testing:** Unit testing, Integration testing
+**Tools:** Git, Maven, Postman, Claude Code
+
+---
+
+## Education
+
+**B.Tech, Mechanical Engineering**, IIT Patna (2016 to 2020)
+
+---
+
+## Get in touch
+
+Happy to compare notes on AI, healthcare or backend systems.
+
+[Email](mailto:vivekrajrollno21@gmail.com) · [LinkedIn](https://www.linkedin.com/in/vivek-raj-443aa814a/) · [Portfolio](https://vivekraj21.github.io/)
