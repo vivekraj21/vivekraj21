@@ -18,7 +18,7 @@ I studied **Mechanical Engineering at IIT Patna**. In 2019 I co-founded **Osteo*
 
 Since 2023 I've been a **Software Engineer at Finoli Technologies**. We built the complete loan journey, covering every stage of a loan from start to finish, and then turned it into an **AI-native banking app**, a banking app where AI is built in from the start. My work covers the **backend**, **AI** and **DevOps**.
 
-Alongside my job, I'm building **[Biosy AI](https://www.biosy.in/)** with my co-founder **[Sujit Yadav](https://github.com/Jitsu-13)**. Most families ignore their health records until something goes wrong, because it all feels too complicated. Biosy is looking to solve this issue by making it **simpler and easier for common people using AI**.
+Alongside my job, I'm building **[Biosy AI](https://www.biosy.in/)** with my co-founder **[Sujit Yadav](https://github.com/Jitsu-13)**. Most families ignore their health records until something goes wrong, because it all feels too complicated. Biosy is looking to solve this issue by making it simpler and easier for common people using AI.
 
 ---
 
